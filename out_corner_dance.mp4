@@ -1,0 +1,15 @@
+ffmpeg exited with status: Some(-2), stderr: ffmpeg version 7.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 14.2.0 (Rev1, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+  libavutil      59. 39.100 / 59. 39.100
+  libavcodec     61. 19.101 / 61. 19.101
+  libavformat    61.  7.100 / 61.  7.100
+  libavdevice    61.  3.100 / 61.  3.100
+  libavfilter    10.  4.100 / 10.  4.100
+  libswscale      8.  3.100 /  8.  3.100
+  libswresample   5.  3.100 /  5.  3.100
+  libpostproc    58.  3.100 / 58.  3.100
+[Parsed_movie_0 @ 0000015e1efed900] Failed to avformat_open_input 'C'
+[AVFilterGraph @ 0000015e1efeb580] Error initializing filters
+Failed to set value 'movie='C:\Users\Digkill\AppData\Local\Temp\.tmpnkY1sH'[wmraw]; [wmraw]scale=176:176,format=rgba,colorchannelmixer=aa=0.8[wm]; [0:v][wm]overlay=x='if(eq(mod(floor(t/1.500000),4),0),W-w-24,if(eq(mod(floor(t/1.500000),4),1),W-w-24,24))':y='if(eq(mod(floor(t/1.500000),4),0),H-h-24,if(eq(mod(floor(t/1.500000),4),1),24,if(eq(mod(floor(t/1.500000),4),2),24,H-h-24)))':format=auto:eval=frame[v]' for option 'filter_complex': No such file or directory
+Error parsing global options: No such file or directory
